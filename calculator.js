@@ -226,7 +226,7 @@ class BreadCalculator {
     const flourWeight = (targetWeight * 100) / totalPercentage;
     const ingredients = {};
     for (const [ing, pct] of Object.entries(process.baker_percentages)) {
-      ingredients[ing] = Math.round((flourWeight * pct) * 10) / 10;
+      ingredients[ing] = Math.round((flourWeight * pct / 100) * 10) / 10;
     }
 
     return {
